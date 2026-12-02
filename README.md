@@ -1,4 +1,4 @@
-# MediCare - Hospital CRM (Tkinter + SQL)
+# MediCare - Hospital CRM (Tkinter)
 Run: `python main.py` - login `admin` / `admin123` (Python 3.8+, no extra packages).
 Opens maximised. F11 = true fullscreen, Esc = leave fullscreen.
 
